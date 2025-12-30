@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Esercizio 2</title>
+</head>
+
+<body>
+    <header>
+        <h1>Text-Converter</h1>
+    </header>
+
+    <hr>
+
+    <main>
+        <div>
+            <p>Inserisci una parola o una frase da modificare</p>
+        </div>
+        <form action="">
+            <!-- Input utente -->
+            <label for="text">String:</label>
+            <textarea id="text" required style="display: block;" rows="5" cols="33">
+            </textarea>
+
+            <!-- Bottoni utente -->
+            <div class="btnContainer">
+                <button type="submit" id="mai">MAIUSC</button>
+                <button type="submit" id="min">Minuscolo</button>
+                <button type="submit" id="cap">Capitalize</button>
+                <button type="submit" id="inv">Invert</button>
+                <button type="submit" id="ana">Anagram</button>
+            </div>
+        </form>
+
+        <hr>
+
+        <!-- div dove viene stampato il risultato -->
+        <div>
+            <h3>Output:</h3>
+            <div>
+                <p id="output"></p>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
